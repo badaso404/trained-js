@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind Template</title>
+    <link href="./output.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <section class="w-screen mx-auto px-4">
+      <nav class="flex flex-wrap">
+        <div class="flex flex-shrink-0 mr-6">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/c/cf/IMG_GradLogo_Black_RGB.png"
+            alt=""
+            class="h-10 w-20 my-2"
+          />
+        </div>
+        <div class="w-full block flex-grow lg:flex lg:items-center lg:w-auto">
+          <div class="text-sm lg:flex-grow">
+            <a
+              href="#"
+              class="block mt-4 lg:inline-block lg:mt-0 text-brown font-bold hover:text-blue-500 mr-4"
+              >Home</a
+            >
+            <a
+              href="#"
+              class="block mt-4 lg:inline-block lg:mt-0 text-brown font-bold hover:text-blue-500 mr-4"
+              >About</a
+            >
+            <a
+              href="#"
+              class="block mt-4 lg:inline-block lg:mt-0 text-brown font-bold hover:text-blue-500 mr-4"
+              >Skills</a
+            >
+            <a
+              href="#"
+              class="block mt-4 lg:inline-block lg:mt-0 text-brown font-bold hover:text-blue-500 mr-4"
+              >Work</a
+            >
+            <a
+              href="#"
+              class="block mt-4 lg:inline-block lg:mt-0 text-brown font-bold hover:text-blue-500"
+              >Contact</a
+            >
+          </div>
+        </div>
+      </nav>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section class="w-screen mx-auto py-4 bg-indigo-700">
+      <div class="px-16 py-8 text-center text-white">
+        <h1 class="w-full text-3xl font-semibold">About me</h1>
+        <h2 class="w-full text-xl">Hallo, Saya Bagas Pratama</h2>
+        <p class="w-full text-lg py-2">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Laboriosam
+          aspernatur molestiae minus maiores tempore architecto aperiam qui,
+          consectetur deserunt ad, asperiores temporibus reiciendis officiis
+          nesciunt veritatis harum culpa est pariatur, tempora debitis? Nam
+          laudantium natus soluta aperiam non, iure commodi quae fuga itaque
+          optio ullam atque voluptates! Architecto, nobis porro?.
+        </p>
+
+        <div class="h-full">
+          <div class="px-4 py-4">
+            <img
+              src="https://img.favpng.com/1/9/15/3d-male-avatar-cartoon-man-with-glasses-Bnq3PC7J_t.jpg"
+              alt=""
+              class="rounded-full w-35 h-37 mx-auto"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- box portofolio -->
+      <div
+        class="grid grid-cols-1 md:grid-cols-3 bg-white py-4 px-4 md:py-8 md:px-8 m-16 rounded-lg"
+      >
+        <div class="max-w-sm shadow-lg px-4 py-4 bg-white m-3 text-center">
+          <i class="fas fa-laptop fa-5x text-blue-500 mb-6"></i>
+          <div class="p-4">
+            <p class="font-bold text-lg md:text-xl mb-6">Programming</p>
+            <p class="text-gray-600 text-base mb-2">PHP</p>
+            <hr class="text-gray-600 mb-2" />
+            <p class="text-gray-600 text-base mb-2">.NET</p>
+            <hr class="text-gray-600 mb-2" />
+            <p class="text-gray-600 text-base mb-2">C++</p>
+            <hr class="text-gray-600 mb-2" />
+            <p class="text-gray-600 text-base mb-2">Java</p>
+            <hr class="text-gray-600 mb-2" />
+          </div>
+          <div class="px-2 py-4">
+            <button
+              type="button"
+              onclick="location.href='https://github.com/badaso404'"
+              class="bg-blue-500 hover:bg-blue-700 text-white font-bold px-4 py-2 shadow-md rounded-tl-lg rounded-br-lg"
+            >
+              Lihat Portofolio
+            </button>
+          </div>
+        </div>
+        <div class="max-w-sm shadow-lg px-4 py-4 bg-white m-3 text-center">
+          <i class="fas fa-brush fa-5x text-orange-500 mb-6"></i>
+          <div class="p-4">
+            <p class="font-bold text-lg md:text-xl mb-6">Design</p>
+            <p class="text-gray-600 text-base mb-2">Figma</p>
+            <hr class="text-gray-600 mb-2" />
+            <p class="text-gray-600 text-base mb-2">Canva</p>
+            <hr class="text-gray-600 mb-2" />
+            <p class="text-gray-600 text-base mb-2">Adobe XD</p>
+            <hr class="text-gray-600 mb-2" />
+            <p class="text-gray-600 text-base mb-2">UI/UX</p>
+            <hr class="text-gray-600 mb-2" />
+          </div>
+          <div class="px-2 py-4">
+            <button
+              type="button"
+              class="bg-orange-500 hover:bg-orange-700 text-white font-bold px-4 py-2 shadow-md rounded-tl-lg rounded-br-lg"
+            >
+              Lihat Portofolio
+            </button>
+          </div>
+        </div>
+        <div class="max-w-sm shadow-lg px-4 py-4 bg-white m-3 text-center">
+          <i class="fas fa-database fa-5x text-pink-500 mb-6"></i>
+          <div class="p-4">
+            <p class="font-bold text-lg md:text-xl mb-6">Database</p>
+            <p class="text-gray-600 text-base mb-2">DBeaver</p>
+            <hr class="text-gray-600 mb-2" />
+            <p class="text-gray-600 text-base mb-2">Mysql</p>
+            <hr class="text-gray-600 mb-2" />
+            <p class="text-gray-600 text-base mb-2">PostgreeSQL</p>
+            <hr class="text-gray-600 mb-2" />
+            <p class="text-gray-600 text-base mb-2">Oracle</p>
+            <hr class="text-gray-600 mb-2" />
+          </div>
+          <div class="px-2 py-4">
+            <button
+              type="button"
+              class="bg-pink-500 hover:bg-pink-700 text-white font-bold px-4 py-2 shadow-md rounded-tl-lg rounded-br-lg"
+            >
+              Lihat Portofolio
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SKILL -->
+    </section>
+    <section class="w-screen mx-auto py-4 bg-white px-4">
+      <div class="flex flex-wrap">
+        <div class="w-full md:w-4/12 ml-auto mr-auto px-4">
+          <!-- source img4.jpg didownload dari situs unsplash.com, Jess Bailey - @jessbailey-->
+          <img
+            src="https://plus.unsplash.com/premium_vector-1752362849681-8bd3e435abdd?q=80&w=1054&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Notebook and pen on a desk"
+            class="max-w-full rounded-lg shadow-lg"
+          />
+        </div>
+        <div class="md:pr-12 md:w-8/12 ml-auto mr-auto px-4">
+          <h1 class="w-full my-2 text-5xl font-bold text-center text-gray-700">
+            Skill Framework
+          </h1>
+          <div class="mb-4">
+            <div
+              class="h-1 mx-auto bg-pink-500 w-2/3 opacity-75 my-0 mx-0 rounded"
+            ></div>
+          </div>
+          <p class="mt-4 text-lg text-gray-600">
+            Berikut adalah item dan skala keahlian untuk framework :
+          </p>
+          <ul class="list-none mt-4">
+            <li class="grid grid-cols-2 py-2">
+              <p class="text-lg text-gray-600">Codeigniter</p>
+              <div class="gradient-skill w-7/8"></div>
+            </li>
+            <li class="grid grid-cols-2 py-2">
+              <p class="text-lg text-gray-600">Laravel</p>
+              <div class="gradient-skill w-3/4"></div>
+            </li>
+            <li class="grid grid-cols-2 py-2">
+              <p class="text-lg text-gray-600">Bootstrap</p>
+              <div class="gradient-skill w-2/3"></div>
+            </li>
+            <li class="grid grid-cols-2 py-2">
+              <p class="text-lg text-gray-600">Tailwindcss</p>
+              <div class="gradient-skill w-1/2"></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="w-screen mx-auto py-4 bg-white">
+      <div class="text-center mb-8 px-4">
+        <h1 class="w-full my-2 text-5xl font-bold text-gray-700">
+          My Recent Work
+        </h1>
+        <div class="mb-4">
+          <div
+            class="h-1 mx-auto bg-pink-500 w-2/3 md:w-1/4 opacity-75 my-0 py-0 rounded"
+          ></div>
+        </div>
+        <p class="text-lg m-4 text-gray-600">
+          Berikut adalah pekerjaan terbaru Saya :
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 m-8">
+          <div class="bg-white px-4 py-4 m-2 shadow-lg rounded">
+            <img
+              src="https://i.pinimg.com/736x/47/1a/16/471a168059251478f55396b50301554b.jpg"
+              class="w-full rounded-lg"
+              alt="Sistem Informasi Penelitian"
+            />
+            <div class="px-2 py-2 text-center">
+              <p class="font-bold text-xl mb-2 text-gray-700">
+                Sistem Informasi Penelitian
+              </p>
+              <p class="text-gray-700 text-base">
+                Sistem Informasi penelitian untuk dosen dan mahasiswa di
+                Universitas XX
+              </p>
+            </div>
+            <div class="px-2 py-4 text-center">
+              <button
+                type="button"
+                class="bg-blue-500 hover:bg-blue-700 text-white font-bold px-4 py-2 shadow-md rounded-tr-lg rounded-bl-lg"
+              >
+                Detail
+              </button>
+            </div>
+          </div>
+          <div class="bg-white px-4 py-4 m-2 shadow-lg rounded">
+            <img
+              src="https://i.pinimg.com/736x/d2/8e/97/d28e97b1ae6172526c3333132c9cf60f.jpg"
+              class="w-full rounded-lg"
+              alt="Sistem Informasi Penelitian"
+            />
+            <div class="px-2 py-2 text-center">
+              <p class="font-bold text-xl mb-2 text-gray-700">
+                Sistem Informasi Penelitian
+              </p>
+              <p class="text-gray-700 text-base">
+                Sistem Informasi penelitian untuk dosen dan mahasiswa di
+                Universitas XX
+              </p>
+            </div>
+            <div class="px-2 py-4 text-center">
+              <button
+                type="button"
+                class="bg-blue-500 hover:bg-blue-700 text-white font-bold px-4 py-2 shadow-md rounded-tr-lg rounded-bl-lg"
+              >
+                Detail
+              </button>
+            </div>
+          </div>
+          <div class="bg-white px-4 py-4 m-2 shadow-lg rounded">
+            <img
+              src="https://i.pinimg.com/736x/22/56/ba/2256bac8959ce5fe4fc4fb8b49904e81.jpg"
+              class="w-full rounded-lg"
+              alt="Sistem Informasi Penelitian"
+            />
+            <div class="px-2 py-2 text-center">
+              <p class="font-bold text-xl mb-2 text-gray-700">
+                Sistem Informasi Penelitian
+              </p>
+              <p class="text-gray-700 text-base">
+                Sistem Informasi penelitian untuk dosen dan mahasiswa di
+                Universitas XX
+              </p>
+            </div>
+            <div class="px-2 py-4 text-center">
+              <button
+                type="button"
+                class="bg-blue-500 hover:bg-blue-700 text-white font-bold px-4 py-2 shadow-md rounded-tr-lg rounded-bl-lg"
+              >
+                Detail
+              </button>
+            </div>
+          </div>
+          <div class="bg-white px-4 py-4 m-2 shadow-lg rounded">
+            <img
+              src="https://i.pinimg.com/736x/71/1a/6a/711a6a7a288361fc1f83be9f4c604d9a.jpg"
+              class="w-full rounded-lg"
+              alt="Sistem Informasi Penelitian"
+            />
+            <div class="px-2 py-2 text-center">
+              <p class="font-bold text-xl mb-2 text-gray-700">
+                Sistem Informasi Penelitian
+              </p>
+              <p class="text-gray-700 text-base">
+                Sistem Informasi penelitian untuk dosen dan mahasiswa di
+                Universitas XX
+              </p>
+            </div>
+            <div class="px-2 py-4 text-center">
+              <button
+                type="button"
+                class="bg-blue-500 hover:bg-blue-700 text-white font-bold px-4 py-2 shadow-md rounded-tr-lg rounded-bl-lg"
+              >
+                Detail
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="w-screen mx-auto py-4 bg-gray-100 h-32">Contact me</section>
+    <section class="w-screen mx-auto py-4 bg-white h-32">Footer</section>
+  </body>
+</html>

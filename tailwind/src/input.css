@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.gradient-skill {
+  background-image: linear-gradient(#fc8181, #fed7d7);
+}
